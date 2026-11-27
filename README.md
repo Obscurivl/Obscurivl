@@ -7,8 +7,7 @@ Estudiante de la Tecnicatura en Programación en la Universidad Tecnológica Nac
 
 ## Contactame
 
-<a href="https://www.instagram.com/obscurivl/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/facundo-vidal-calorio-a829373a4/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/obscurivl/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white"/></a> <a href="https://www.linkedin.com/in/facundo-vidal-calorio-a829373a4/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 -------------------
 
