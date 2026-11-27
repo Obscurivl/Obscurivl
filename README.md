@@ -2,12 +2,6 @@
   
 ## Sobre mi
 Estudiante de la Tecnicatura en Programación en la Universidad Tecnológica Nacional (UTN).
--------------------
-
-## Contact
-<a href="https://instagram.com" target="_blank">
-  <img src="https://shields.io" alt="Instagram" />
-</a>
 
 -------------------
 
